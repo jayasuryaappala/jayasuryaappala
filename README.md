@@ -24,7 +24,7 @@ Here are some ideas to get you started:
 <a href="https://github.com/jayasuryaappala" target="_blank">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=jauasuryaappala&style=for-the-badge&color=00ff41&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=jayasuryaappala&style=for-the-badge&color=00ff41&label=PROFILE+VIEWS"/>
 
 </div>
 
