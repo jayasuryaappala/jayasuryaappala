@@ -16,8 +16,7 @@ Here are some ideas to get you started:
 -->
 <div align="center">
 
-![Typing SVG]((https://readme-typing-svg.demolab.com/demo/?multiline=true&lines=HI+I'm+Jayasurya))
-
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&multiline=true&width=435&lines=HI+I'm+Jayasurya)](https://git.io/typing-svg)
 <a href="https://bhavyasharmaportfolio.vercel.app" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-00ff41?style=for-the-badge&logo=vercel&logoColor=black"/>
 </a>
