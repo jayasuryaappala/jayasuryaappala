@@ -14,3 +14,37 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<div align="center">
+
+![Typing SVG]((https://readme-typing-svg.demolab.com/demo/?multiline=true&lines=HI+I'm+Jayasurya))
+
+<a href="https://bhavyasharmaportfolio.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-00ff41?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+<a href="https://github.com/jayasuryaappala" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=jauasuryaappala&style=for-the-badge&color=00ff41&label=PROFILE+VIEWS"/>
+
+</div>
+
+
+
+## ⚡ Tech Stack
+
+<div align="center">
+
+### 💻 Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+
+</div>
+
+
+
+
+<div align="center">
+<img src="https://komarev.com/ghpvc/?username=jayasuryaappala&color=00ff41&style=flat&label=visitors"/>
+</div>
