@@ -16,8 +16,7 @@ Here are some ideas to get you started:
 -->
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&multiline=true&width=435&lines=HI+I'm+Jayasurya)](https://git.io/typing-svg)
-
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=32&pause=1000&color=1C75F7&width=435&lines=HI+I'M+JAYASURYA)](https://git.io/typing-svg)
 
   <img src="https://img.shields.io/badge/Portfolio-00ff41?style=for-the-badge&logo=vercel&logoColor=black"/>
 </a>
