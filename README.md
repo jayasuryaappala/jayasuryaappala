@@ -26,9 +26,6 @@ Here are some ideas to get you started:
 <img src="https://komarev.com/ghpvc/?username=jayasuryaappala&style=for-the-badge&color=00ff41&label=PROFILE+VIEWS"/>
 
 </div>
-
-
-
 ## ⚡ Tech Stack
 
 <div align="center">
@@ -40,10 +37,6 @@ Here are some ideas to get you started:
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
 </div>
-
-
-
-
 <div align="center">
 <img src="https://komarev.com/ghpvc/?username=jayasuryaappala&color=00ff41&style=flat&label=visitors"/>
 </div>
