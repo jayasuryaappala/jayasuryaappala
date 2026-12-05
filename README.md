@@ -43,7 +43,6 @@ Here are some ideas to get you started:
 
 
 
-
 <div align="center">
 <img src="https://komarev.com/ghpvc/?username=jayasuryaappala&color=00ff41&style=flat&label=visitors"/>
 </div>
