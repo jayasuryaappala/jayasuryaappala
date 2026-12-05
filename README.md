@@ -22,10 +22,9 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <div align="center">
-<span color='red'>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=32&pause=1000&color=1C75F7&width=435&lines=HI+I'M+JAYASURYA)](https://git.io/typing-svg)
-</span>
+
 
   <img src="https://img.shields.io/badge/Portfolio-00ff41?style=for-the-badge&logo=vercel&logoColor=black"/>
 </a>
